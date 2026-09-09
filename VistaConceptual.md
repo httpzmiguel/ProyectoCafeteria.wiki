@@ -1,3 +1,4 @@
 #Mapa Conceptual
 
-<img width="862" height="436" alt="Visual Paradigm" src="https://github.com/user-attachments/assets/53d09909-8707-44a4-b126-0ddd853a6522" />
+
+<img width="788" height="339" alt="Mapa conceptual" src="https://github.com/user-attachments/assets/17fa983f-8f66-47dd-a0eb-38d61497eceb" />
