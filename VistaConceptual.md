@@ -1,4 +1,4 @@
 #Mapa Conceptual
 
 
-<img width="788" height="339" alt="Mapa conceptual" src="https://github.com/user-attachments/assets/17fa983f-8f66-47dd-a0eb-38d61497eceb" />
+<img width="1162" height="525" alt="image" src="https://github.com/user-attachments/assets/ce948a03-a32a-49d0-8d9e-c4736351cf5d" />
