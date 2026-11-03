@@ -1,5 +1,6 @@
 # Requerimientos No Funcionales
-
+|Nro|Descripción|Usuario Funcional|
+|-|-|-
 |RNF-01|El sistema debe contar con opciones claras y fáciles de utilizar para que los empleados de la cafetería puedan manejarlo sin dificultades.|
 |RNF-02|El sistema debe responder rápidamente al registrar pedidos, consultar productos y actualizar estados.|
 |RNF-03|El código debe estar organizado en clases y paquetes para facilitar su modificación y mantenimiento.|
