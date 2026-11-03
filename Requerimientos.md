@@ -1,7 +1,13 @@
 #Requerimientos
-|Nro|Descripción|Usuario Funcional|Email|
-|-|-|-|-|
-|RQ01|Se requiere que el programa registre el ingreso de una moto identificándola con la placa, marca. Numero de identificación del dueño, debe permitir registrar el ingreso de una moto al parqueadero ocupando uno de los espacios disponibles|@vinn1|vinni9@gmail.com|
-|RQ02|El sistema debe gestionar un parqueadero exclusivo para motos con un total de 23 espacios|@vinn1|vinni9@gmail.com|
-|RQ03|Debe registrar la salida de la moto buscando por su placa, Debe calcular el valor a pagar aplicando una tarifa base de $40 (por minuto)|@vinn1|vinni9@gmail.com|
-|RQ04|Debe registar el Tipo/Medio de pago: Efectivo o Nequi, y al final generando un reporte total del dia|@vinn1|vinni9@gmail.com|
+|Nro|Descripción|Usuario Funcional|
+|-|-|-|
+|RF-01|El sistema debe permitir registrar nuevos productos en el menú de la cafetería.|
+|RF-02|El sistema debe permitir actualizar la información de los productos, incluyendo su nombre, precio, descripción y categoría.|
+|RF-03|El sistema debe permitir eliminar productos que ya no se encuentren disponibles en el menú.|
+|RF-04|El sistema debe mostrar los productos disponibles, organizados por categorías.|
+|RF-05|El sistema debe permitir agregar ingredientes o extras a los productos seleccionados, modificando su precio cuando corresponda.|
+|RF-06|El sistema debe permitir crear combos que agrupen varios productos del menú.|
+|RF-07|El sistema debe permitir seleccionar diferentes opciones dentro de los combos disponibles.|
+|RF-08|El sistema debe permitir crear pedidos y agregar uno o varios productos.|
+|RF-09|El sistema debe permitir modificar las cantidades o los productos de un pedido antes de que sea entregado.|
+|RF-10|El sistema debe calcular automáticamente el precio total de un pedido teniendo en cuenta los productos, extras y promociones aplicadas.|
