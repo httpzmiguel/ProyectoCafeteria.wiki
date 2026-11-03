@@ -1,1 +1,3 @@
-Welcome to the ProyectoMoto1 wiki!
+Proyecto Cafeteria
+Luis Miguel Valencia
+Jhonatan Andres Hinestroza
